@@ -1,0 +1,594 @@
+# meng 自建免费配置 2026-12-28
+# 亚洲线路来源: GitHub 公开聚合 yy1588133/proxy-pool, passionsu-su/free-nodes, lemonnova/free-clash-nodes, ermaozi/get_subscribe
+# 亚洲自动组在你的设备上以 https://cp.cloudflare.com/generate_204 自动选最快; WARP 为自注册免费账号, 日本中转优先, 全挂自动退直连
+# 国内直连, 其余走节点选择
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: false
+geodata-mode: true
+geo-auto-update: true
+geo-update-interval: 24
+geox-url:
+  geoip: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geoip.dat
+  geosite: https://github.com/MetaCubeX/meta-rules-dat/releases/download/latest/geosite.dat
+dns:
+  enable: true
+  ipv6: false
+  enhanced-mode: fake-ip
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  fallback:
+  - https://dns.google/dns-query
+  - https://1.1.1.1/dns-query
+  fake-ip-filter:
+  - '*.lan'
+  - '*.local'
+  - localhost.*
+  - '*.msftconnecttest.com'
+  - '*.msftncsi.com'
+proxies:
+- name: 🇯🇵JP-01-vless
+  network: ws
+  port: 52923
+  server: 140.245.91.236
+  type: vless
+  uuid: f6c628d0-209d-48cd-bf99-627e96138b8e
+  ws-opts:
+    headers:
+      host: 140.245.91.236:52923
+    path: /
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP-02-vless
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4
+    short-id: e295fe30ac8e9c41
+  server: node2.565651.xyz
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  uuid: bf6f8771-654f-4072-a1c9-dadb3b36da56
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🇯🇵JP-03-vless
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ
+    short-id: 9b1813e63f474741
+  server: 103.204.174.80
+  servername: gateway.icloud.com
+  tls: true
+  type: vless
+  uuid: 91a538f2-e8d6-4fd1-b00a-d39522f20c35
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-04-ss
+  password: '123456'
+  port: 5555
+  server: 8.216.17.189
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-05-ss
+  password: '123456'
+  port: 5555
+  server: 8.216.18.189
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-06-ss
+  password: '123456'
+  port: 5555
+  server: 8.216.18.170
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-07-ss
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-08-ss
+  password: '123456'
+  port: 6666
+  server: 8.216.7.10
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-09-ss
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-10-ss
+  password: '123456'
+  port: 5555
+  server: 8.209.245.25
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-11-ss
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-12-ss
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-13-ss
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇯🇵JP-14-ss
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-01-vless
+  network: ws
+  port: 443
+  server: 172.66.0.172
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-02-vless
+  network: ws
+  port: 443
+  server: www.hltv.org
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-03-vless
+  network: ws
+  port: 443
+  server: 172.64.150.17
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-04-vless
+  network: ws
+  port: 443
+  server: icook.hk
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-05-vless
+  network: ws
+  port: 443
+  server: cu.877774.xyz
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 🇸🇬SG-06-vmess
+  port: 11371
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-07-vless
+  port: 17490
+  server: onhit.shalanax.com
+  servername: www.microsoft.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 51d16b84-aa13-4150-9763-b2f517b4d776
+  udp: true
+- name: 🇸🇬SG-08-hysteria2
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  port: 16435
+  server: 168.138.161.153
+  sni: zaobasg.890718.xyz
+  type: hysteria2
+  udp: true
+- name: 🇸🇬SG-09-vless
+  network: ws
+  port: 2052
+  server: 104.18.109.147
+  tls: false
+  type: vless
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  ws-opts:
+    headers:
+      Host: www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com
+    path: /Telegram-XV2ry2?ed=2048
+  udp: true
+- name: 🇸🇬SG-10-vless
+  network: ws
+  port: 8080
+  server: 104.26.13.31
+  servername: ip.sb
+  tls: false
+  type: vless
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  ws-opts:
+    headers:
+      Host: bdfba-cool-tree-b580.v8fz4kbv.workers.dev
+    path: /
+  udp: true
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  name: 🇸🇬SG-11-vless
+  port: 443
+  server: specialforces.asia
+  servername: m.zoom.us
+  tls: true
+  type: vless
+  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+  udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 🇸🇬SG-12-vless
+  network: ws
+  port: 443
+  server: 172.66.214.132
+  servername: xx.jimobenpao.com
+  tls: true
+  type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  ws-opts:
+    headers:
+      Host: xx.jimobenpao.com
+    path: /
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰HK-01-vless
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+  server: 213.110.70.181
+  servername: addons.mozilla.org
+  tls: true
+  type: vless
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
+  udp: true
+- cipher: aes-256-gcm
+  name: 🇭🇰HK-02-ss
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+  udp: true
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 🇭🇰HK-03-vmess
+  network: ws
+  port: 443
+  server: gdp-permalink-miscellaneous-canal.trycloudflare.com
+  servername: gdp-permalink-miscellaneous-canal.trycloudflare.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  ws-opts:
+    headers:
+      Host: gdp-permalink-miscellaneous-canal.trycloudflare.com
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+- client-fingerprint: chrome
+  name: 🇭🇰HK-04-vless
+  network: ws
+  port: 48826
+  server: 202.85.53.7
+  servername: 202.85.53.7
+  tls: false
+  type: vless
+  udp: true
+  uuid: c190fa36-269d-4de8-9a34-79125242f061
+  ws-opts:
+    headers:
+      Host: 202.85.53.7
+    path: /?ed=2560
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-05-vmess
+  port: 11371
+  server: 157.254.25.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇭🇰HK-06-vmess
+  port: 1270
+  server: 157.254.25.17
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇭🇰HK-07-vless
+  server: 8.217.1.203
+  port: 8443
+  type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: 🇰🇷KR-01-trojan
+  server: 43.200.1.210
+  port: 443
+  type: trojan
+  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
+  sni: 43.200.1.210
+  skip-cert-verify: false
+  udp: true
+- name: 🇰🇷KR-02-trojan
+  server: 3.38.185.207
+  port: 443
+  type: trojan
+  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
+  sni: 3.38.185.207
+  skip-cert-verify: true
+  udp: true
+- name: 🇰🇷KR-03-vless
+  network: ws
+  port: 25555
+  server: 152.69.226.63
+  tls: false
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  ws-opts:
+    path: /
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷KR-04-ss
+  password: '12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
+  udp: true
+- client-fingerprint: random
+  name: 🇰🇷KR-05-anytls
+  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+  port: 36779
+  server: 177.2.20.241
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: anytls
+  udp: true
+- name: 🇰🇷KR-06-anytls
+  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+  port: 56778
+  server: 177.0.139.170
+  skip-cert-verify: true
+  sni: www.lamer.com.jp
+  type: anytls
+  udp: true
+- client-fingerprint: random
+  name: 🇰🇷KR-07-anytls
+  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+  port: 36779
+  server: 177.2.20.245
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: anytls
+  udp: true
+- name: WARP-日本中转
+  type: wireguard
+  server: 162.159.192.1
+  port: 2408
+  private-key: KIvEl+bzVZ9srF5Mt8j3c7798gx31Pe6rD9X692YEEo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2
+  reserved: &id001
+  - 63
+  - 79
+  - 115
+  mtu: 1280
+  udp: true
+  dialer-proxy: JP-中转池
+- name: WARP-直连1
+  type: wireguard
+  server: 162.159.192.1
+  port: 2408
+  private-key: KIvEl+bzVZ9srF5Mt8j3c7798gx31Pe6rD9X692YEEo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2
+  reserved: *id001
+  mtu: 1280
+  udp: true
+- name: WARP-直连2
+  type: wireguard
+  server: 162.159.193.1
+  port: 2408
+  private-key: KIvEl+bzVZ9srF5Mt8j3c7798gx31Pe6rD9X692YEEo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2
+  reserved: *id001
+  mtu: 1280
+  udp: true
+- name: WARP-直连3
+  type: wireguard
+  server: 162.159.195.1
+  port: 2408
+  private-key: KIvEl+bzVZ9srF5Mt8j3c7798gx31Pe6rD9X692YEEo=
+  public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
+  ip: 172.16.0.2
+  reserved: *id001
+  mtu: 1280
+  udp: true
+proxy-groups:
+- name: 节点选择
+  type: select
+  proxies:
+  - 亚洲自动
+  - WARP
+  - DIRECT
+- name: 亚洲自动
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  proxies:
+  - 🇯🇵JP-01-vless
+  - 🇯🇵JP-02-vless
+  - 🇯🇵JP-03-vless
+  - 🇯🇵JP-04-ss
+  - 🇯🇵JP-05-ss
+  - 🇯🇵JP-06-ss
+  - 🇯🇵JP-07-ss
+  - 🇯🇵JP-08-ss
+  - 🇯🇵JP-09-ss
+  - 🇯🇵JP-10-ss
+  - 🇯🇵JP-11-ss
+  - 🇯🇵JP-12-ss
+  - 🇯🇵JP-13-ss
+  - 🇯🇵JP-14-ss
+  - 🇸🇬SG-01-vless
+  - 🇸🇬SG-02-vless
+  - 🇸🇬SG-03-vless
+  - 🇸🇬SG-04-vless
+  - 🇸🇬SG-05-vless
+  - 🇸🇬SG-06-vmess
+  - 🇸🇬SG-07-vless
+  - 🇸🇬SG-08-hysteria2
+  - 🇸🇬SG-09-vless
+  - 🇸🇬SG-10-vless
+  - 🇸🇬SG-11-vless
+  - 🇸🇬SG-12-vless
+  - 🇭🇰HK-01-vless
+  - 🇭🇰HK-02-ss
+  - 🇭🇰HK-03-vmess
+  - 🇭🇰HK-04-vless
+  - 🇭🇰HK-05-vmess
+  - 🇭🇰HK-06-vmess
+  - 🇭🇰HK-07-vless
+  - 🇰🇷KR-01-trojan
+  - 🇰🇷KR-02-trojan
+  - 🇰🇷KR-03-vless
+  - 🇰🇷KR-04-ss
+  - 🇰🇷KR-05-anytls
+  - 🇰🇷KR-06-anytls
+  - 🇰🇷KR-07-anytls
+- name: WARP
+  type: fallback
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  lazy: true
+  proxies:
+  - WARP-日本中转
+  - WARP-直连1
+  - WARP-直连2
+  - WARP-直连3
+- name: JP-中转池
+  type: url-test
+  url: https://cp.cloudflare.com/generate_204
+  interval: 300
+  tolerance: 50
+  lazy: true
+  hidden: true
+  proxies:
+  - 🇯🇵JP-01-vless
+  - 🇯🇵JP-02-vless
+  - 🇯🇵JP-03-vless
+  - 🇯🇵JP-04-ss
+  - 🇯🇵JP-05-ss
+  - 🇯🇵JP-06-ss
+  - 🇯🇵JP-07-ss
+  - 🇯🇵JP-08-ss
+  - 🇯🇵JP-09-ss
+  - 🇯🇵JP-10-ss
+  - 🇯🇵JP-11-ss
+  - 🇯🇵JP-12-ss
+  - 🇯🇵JP-13-ss
+  - 🇯🇵JP-14-ss
+rules:
+- GEOSITE,cn,DIRECT
+- GEOIP,CN,DIRECT,no-resolve
+- MATCH,节点选择
