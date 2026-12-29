@@ -1,40 +1,48 @@
-vless=140.245.91.236:52923, method=none, password=f6c628d0-209d-48cd-bf99-627e96138b8e, obfs=ws, obfs-host=140.245.91.236:52923, obfs-uri=/, udp-relay=true, tag=🇯🇵JP-01-vless
-vless=node2.565651.xyz:443, method=none, password=bf6f8771-654f-4072-a1c9-dadb3b36da56, obfs=over-tls, obfs-host=www.cloudflare.com, reality-base64-pubkey=FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4, reality-hex-shortid=e295fe30ac8e9c41, vless-flow=xtls-rprx-vision, udp-relay=true, tag=🇯🇵JP-02-vless
-vless=103.204.174.80:443, method=none, password=91a538f2-e8d6-4fd1-b00a-d39522f20c35, obfs=over-tls, obfs-host=gateway.icloud.com, reality-base64-pubkey=c8xReeCgCTOZ2snvR7I4sPtSYAJquSC-_pAIuZG3rVQ, reality-hex-shortid=9b1813e63f474741, vless-flow=xtls-rprx-vision, udp-relay=true, tag=🇯🇵JP-03-vless
-shadowsocks=8.216.17.189:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-04-ss
-shadowsocks=8.216.18.189:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-05-ss
-shadowsocks=8.216.18.170:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-06-ss
-shadowsocks=8.216.14.94:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-07-ss
-shadowsocks=8.216.7.10:6666, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-08-ss
-shadowsocks=8.211.174.60:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-09-ss
-shadowsocks=8.209.245.25:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-10-ss
-shadowsocks=8.216.16.102:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-11-ss
-shadowsocks=8.216.9.151:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-12-ss
-shadowsocks=8.216.18.167:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-13-ss
-shadowsocks=8.216.14.14:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-14-ss
-vless=172.66.0.172:443, method=none, password=54a84681-99f5-4cff-b42a-832746b0877d, obfs=wss, obfs-host=xx.jimobenpao.com, obfs-uri=/, tls-verification=true, udp-relay=true, tag=🇸🇬SG-01-vless
-vless=www.hltv.org:443, method=none, password=54a84681-99f5-4cff-b42a-832746b0877d, obfs=wss, obfs-host=xx.jimobenpao.com, obfs-uri=/, tls-verification=true, udp-relay=true, tag=🇸🇬SG-02-vless
-vless=172.64.150.17:443, method=none, password=54a84681-99f5-4cff-b42a-832746b0877d, obfs=wss, obfs-host=xx.jimobenpao.com, obfs-uri=/, tls-verification=true, udp-relay=true, tag=🇸🇬SG-03-vless
-vless=icook.hk:443, method=none, password=54a84681-99f5-4cff-b42a-832746b0877d, obfs=wss, obfs-host=xx.jimobenpao.com, obfs-uri=/, tls-verification=true, udp-relay=true, tag=🇸🇬SG-04-vless
-vless=cu.877774.xyz:443, method=none, password=54a84681-99f5-4cff-b42a-832746b0877d, obfs=wss, obfs-host=xx.jimobenpao.com, obfs-uri=/, tls-verification=true, udp-relay=true, tag=🇸🇬SG-05-vless
-vmess=91.124.168.6:11371, method=none, password=5c040f1d-45db-43bd-8d46-e4950e433735, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=false, udp-relay=true, tag=🇸🇬SG-06-vmess
-vless=onhit.shalanax.com:17490, method=none, password=51d16b84-aa13-4150-9763-b2f517b4d776, obfs=over-tls, obfs-host=www.microsoft.com, tls-verification=false, udp-relay=true, tag=🇸🇬SG-07-vless
-hysteria2=168.138.161.153:16435, password=dca14e9f-0501-4b65-b740-b801c09fd80c, tls-host=zaobasg.890718.xyz, tls-verification=true, udp-relay=true, tag=🇸🇬SG-08-hysteria2
-vless=104.18.109.147:2052, method=none, password=c29d39bd-92a4-45db-bb61-56013998617c, obfs=ws, obfs-host=www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com, obfs-uri=/Telegram-XV2ry2?ed=2048, udp-relay=true, tag=🇸🇬SG-09-vless
-vless=104.26.13.31:8080, method=none, password=3e06b1db-2efb-446e-ba2d-68850dfd2f9d, obfs=ws, obfs-host=bdfba-cool-tree-b580.v8fz4kbv.workers.dev, obfs-uri=/, udp-relay=true, tag=🇸🇬SG-10-vless
-vless=specialforces.asia:443, method=none, password=ced310d4-b55a-484a-a048-7d5151347c55, obfs=over-tls, obfs-host=m.zoom.us, tls-verification=true, udp-relay=true, tag=🇸🇬SG-11-vless
-vless=172.66.214.132:443, method=none, password=54a84681-99f5-4cff-b42a-832746b0877d, obfs=wss, obfs-host=xx.jimobenpao.com, obfs-uri=/, tls-verification=true, udp-relay=true, tag=🇸🇬SG-12-vless
-vless=213.110.70.181:443, method=none, password=a43d2226-c682-4bd5-a23b-45af981ee9d4, obfs=over-tls, obfs-host=addons.mozilla.org, reality-base64-pubkey=zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ, reality-hex-shortid=3f5079f57e81ab41, vless-flow=xtls-rprx-vision, udp-relay=true, tag=🇭🇰HK-01-vless
-shadowsocks=151.247.44.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp-relay=true, tag=🇭🇰HK-02-ss
-vmess=gdp-permalink-miscellaneous-canal.trycloudflare.com:443, method=none, password=2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea, obfs=wss, obfs-host=gdp-permalink-miscellaneous-canal.trycloudflare.com, obfs-uri=/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm, tls-verification=true, udp-relay=true, tag=🇭🇰HK-03-vmess
-vless=202.85.53.7:48826, method=none, password=c190fa36-269d-4de8-9a34-79125242f061, obfs=ws, obfs-host=202.85.53.7, obfs-uri=/?ed=2560, udp-relay=true, tag=🇭🇰HK-04-vless
-vmess=157.254.25.15:11371, method=none, password=5c040f1d-45db-43bd-8d46-e4950e433735, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=false, udp-relay=true, tag=🇭🇰HK-05-vmess
-vmess=157.254.25.17:1270, method=none, password=5c040f1d-45db-43bd-8d46-e4950e433735, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=false, udp-relay=true, tag=🇭🇰HK-06-vmess
-vless=8.217.1.203:8443, method=none, password=8b17beac-b143-447d-aa68-14cbb121a602, obfs=over-tls, obfs-host=www.apple.com, reality-base64-pubkey=74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38, reality-hex-shortid=0bf55f64, vless-flow=xtls-rprx-vision, udp-relay=true, tag=🇭🇰HK-07-vless
-trojan=43.200.1.210:443, password=31591f6d-a620-4d78-80c1-a2c1625f8192, over-tls=true, tls-host=43.200.1.210, tls-verification=true, udp-relay=true, tag=🇰🇷KR-01-trojan
-trojan=3.38.185.207:443, password=31591f6d-a620-4d78-80c1-a2c1625f8192, over-tls=true, tls-host=3.38.185.207, tls-verification=false, udp-relay=true, tag=🇰🇷KR-02-trojan
-vless=152.69.226.63:25555, method=none, password=27c5483f-17f4-48ae-9a04-def53d88440d, obfs=ws, obfs-uri=/, udp-relay=true, tag=🇰🇷KR-03-vless
-shadowsocks=115.161.136.145:10099, method=chacha20-ietf-poly1305, password=12242, udp-relay=true, tag=🇰🇷KR-04-ss
-anytls=177.2.20.241:36779, password=47f74d8a-31f4-40fa-bea1-7a4643fd77ca, over-tls=true, tls-host=www.lamer.com, tls-verification=false, udp-relay=true, tag=🇰🇷KR-05-anytls
-anytls=177.0.139.170:56778, password=47f74d8a-31f4-40fa-bea1-7a4643fd77ca, over-tls=true, tls-host=www.lamer.com.jp, tls-verification=false, udp-relay=true, tag=🇰🇷KR-06-anytls
-anytls=177.2.20.245:36779, password=47f74d8a-31f4-40fa-bea1-7a4643fd77ca, over-tls=true, tls-host=www.lamer.com, tls-verification=false, udp-relay=true, tag=🇰🇷KR-07-anytls
+anytls=177.0.139.170:56777, password=7435d9dc-af4e-4e81-a3d8-97750a428fa7, over-tls=true, tls-host=www.lamer.com.jp, tls-verification=false, udp-relay=true, tag=🇯🇵JP-01-anytls
+anytls=jp-1.fzvip1.com:24160, password=bd596c57-76fe-4da7-8832-4fa46c67d02d, over-tls=true, tls-host=www.mihoyo.com, tls-verification=false, udp-relay=true, tag=🇯🇵JP-02-anytls
+trojan=sclass-c2.catcat321.com:20003, password=ca71cf46-cebd-42f1-8c1f-42f60dac6246, over-tls=true, tls-host=hk.catxstar.com, tls-verification=true, udp-relay=true, tag=🇯🇵JP-03-trojan
+vless=x.jimobenpao.com:443, method=none, password=54a84681-99f5-4cff-b42a-832746b0877d, obfs=wss, obfs-host=x.jimobenpao.com, obfs-uri=/, tls-verification=true, udp-relay=true, tag=🇯🇵JP-04-vless
+vless=node2.565651.xyz:22, method=none, password=5fdf9447-06e8-46a9-9cd2-67e949f32f17, obfs=over-tls, obfs-host=www.cloudflare.com, reality-base64-pubkey=FE18081Cm-WUzpu6JyGpmlJqHEZpDmeWCAcisuRKtX4, reality-hex-shortid=814461672b42cf54, vless-flow=xtls-rprx-vision, udp-relay=true, tag=🇯🇵JP-05-vless
+vless=31.76.91.127:443, method=none, password=90f63942-02d5-478c-bc7f-039f8ba6fdd9, obfs=over-tls, obfs-host=8.8.8.8, reality-base64-pubkey=BrviUqqkyWBgfB9QAouW-Te4F6MG23B5LkFTEIr7znU, reality-hex-shortid=c6d4905edf82fff7, vless-flow=xtls-rprx-vision, udp-relay=true, tag=🇯🇵JP-06-vless
+vless=209.248.46.191:8443, method=none, password=01031a63-071e-4f08-be37-1cfd2ff60f4c, obfs=over-tls, obfs-host=www.python.org, reality-base64-pubkey=NM9noyeTi5SKN77e51syM3p7FzovacWP_qUwlKqfKTw, reality-hex-shortid=a26069da, vless-flow=xtls-rprx-vision, udp-relay=true, tag=🇯🇵JP-07-vless
+vless=132.145.119.56:21467, method=none, password=551bfb4b-7658-4126-a79b-4da0e11e9c92, obfs=ws, obfs-uri=/, udp-relay=true, tag=🇯🇵JP-08-vless
+vmess=168.110.63.247:8081, method=none, password=c3bde296-8e44-4b8c-a325-577d5b3cc7c8, obfs=ws, obfs-uri=/, udp-relay=true, tag=🇯🇵JP-09-vmess
+shadowsocks=8.216.9.154:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-10-ss
+shadowsocks=8.209.253.213:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-11-ss
+shadowsocks=8.209.236.2:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-12-ss
+shadowsocks=8.216.15.30:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-13-ss
+shadowsocks=8.216.6.223:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-14-ss
+shadowsocks=8.216.9.42:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-15-ss
+shadowsocks=8.211.130.59:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-16-ss
+shadowsocks=8.216.17.52:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-17-ss
+shadowsocks=8.216.6.19:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-18-ss
+shadowsocks=47.74.17.125:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-19-ss
+shadowsocks=8.216.9.217:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-20-ss
+shadowsocks=47.74.18.249:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-21-ss
+shadowsocks=8.209.249.190:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-22-ss
+shadowsocks=8.209.221.90:5555, method=aes-256-gcm, password=123456, udp-relay=true, tag=🇯🇵JP-23-ss
+hysteria2=66.42.62.253:443, password=lcukeQcjj91y5esgo4RzHjczY4Dv4UJy, salamander-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY, tls-host=www.cloudflare.com, tls-verification=false, udp-relay=true, tag=🇸🇬SG-01-hysteria2
+hysteria2=168.138.161.153:16435, password=dca14e9f-0501-4b65-b740-b801c09fd80c, tls-host=zaobasg.890718.xyz, tls-verification=true, udp-relay=true, tag=🇸🇬SG-02-hysteria2
+hysteria2=13.212.57.108:443, password=7e68e32f-8015-4f37-9082-70e8b0b58043, tls-host=www.bing.com, tls-verification=false, udp-relay=true, tag=🇸🇬SG-03-hysteria2
+anytls=hk-1.fzvip1.com:24200, password=bd596c57-76fe-4da7-8832-4fa46c67d02d, over-tls=true, tls-host=www.lamer.com.sg, tls-verification=false, udp-relay=true, tag=🇸🇬SG-04-anytls
+trojan=www.wto.org:8443, password=ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f, obfs=wss, obfs-host=jiangjc.pages.dev, obfs-uri=/, tls-verification=false, udp-relay=true, tag=🇸🇬SG-05-trojan
+vless=217.142.185.237:2053, method=none, password=5c03c190-b7e7-40ee-bdff-df71a1be8e29, obfs=ws, obfs-host=217.142.185.237, obfs-uri=/, udp-relay=true, tag=🇸🇬SG-06-vless
+vless=213.35.126.38:443, method=none, password=9744a73b-359d-4524-818d-0935f015692c, obfs=ws, obfs-host=213.35.126.38, obfs-uri=/, udp-relay=true, tag=🇸🇬SG-07-vless
+vless=104.17.139.125:443, method=none, password=54a84681-99f5-4cff-b42a-832746b0877d, obfs=wss, obfs-host=xx.jimobenpao.com, obfs-uri=/, tls-verification=true, udp-relay=true, tag=🇸🇬SG-08-vless
+vless=www.garmin.com:443, method=none, password=54a84681-99f5-4cff-b42a-832746b0877d, obfs=wss, obfs-host=xx.jimobenpao.com, obfs-uri=/, tls-verification=true, udp-relay=true, tag=🇸🇬SG-09-vless
+vless=138.2.102.168:45119, method=none, password=61d839a8-2bc8-4739-a737-585d8fa38350, obfs=ws, obfs-host=138.2.102.168, obfs-uri=/, udp-relay=true, tag=🇸🇬SG-10-vless
+vless=of.interviewpig.xyz:443, method=none, password=35d4f917-83ff-479e-97f1-a8c83778c33d, obfs=over-tls, obfs-host=of.interviewpig.xyz, tls-verification=true, vless-flow=xtls-rprx-vision, udp-relay=true, tag=🇸🇬SG-11-vless
+vmess=104.248.148.147:21888, method=none, password=ae7486f9-d7b7-4f26-97a0-dc5b093dfa89, aead=false, obfs=ws, obfs-host=104.248.148.147, obfs-uri=/, udp-relay=true, tag=🇸🇬SG-12-vmess
+shadowsocks=91.124.168.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp-relay=true, tag=🇸🇬SG-13-ss
+shadowsocks=149.88.107.47:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp-relay=true, tag=🇸🇬SG-14-ss
+shadowsocks=158.173.142.9:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp-relay=true, tag=🇸🇬SG-15-ss
+shadowsocks=149.88.106.74:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp-relay=true, tag=🇸🇬SG-16-ss
+shadowsocks=149.88.107.74:19999, method=aes-256-gcm, password=ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=, udp-relay=true, tag=🇸🇬SG-17-ss
+vless=tool.toolfable.com:443, method=none, password=9015df98-bede-40a9-a3ea-bd7b9973b48d, obfs=wss, obfs-host=tool.toolfable.com, obfs-uri=/70079ed6b1a3, tls-verification=true, udp-relay=true, tag=🇭🇰HK-01-vless
+vmess=87.83.171.8:1270, method=none, password=5c040f1d-45db-43bd-8d46-e4950e433735, obfs=over-tls, obfs-host=xmfhlpy.com, tls-verification=true, udp-relay=true, tag=🇭🇰HK-02-vmess
+vmess=47.86.198.75:80, method=none, password=f0d3987f-84f5-417d-95ad-2a2f3df2a00c, obfs=ws, obfs-host=realname.chinatelecomhk.com, obfs-uri=/spn.html, udp-relay=true, tag=🇭🇰HK-03-vmess
+hysteria2=158.180.78.108:443, password=f6207505171a5f7e7cb36ae9, tls-host=www.bing.com, tls-verification=false, udp-relay=true, tag=🇰🇷KR-01-hysteria2
+hysteria2=203.231.242.24:38443, password=nOHezw6rOD0TP_oLHsSJaw, tls-host=www.bing.com, tls-verification=false, udp-relay=true, tag=🇰🇷KR-02-hysteria2
+hysteria2=141.164.47.186:443, password=mCA__Wc8BaGMwbXur6mu7JiSJuPuNU3f1hO3kbUUuXc, salamander-password=FVBEvdmY9BSrqxKcnwkZQUUSOvsvZ78fFeN5xeF6-qQ, tls-host=www.bing.com, tls-verification=false, udp-relay=true, tag=🇰🇷KR-03-hysteria2
+vmess=54.180.96.67:8888, method=none, password=ae7486f9-d7b7-4f26-97a0-dc5b093dfa89, aead=false, obfs=ws, obfs-host=54.180.96.67, obfs-uri=/, udp-relay=true, tag=🇰🇷KR-04-vmess
+shadowsocks=54.180.230.15:8443, method=chacha20-ietf-poly1305, password=7e68e32f-8015-4f37-9082-70e8b0b58043, udp-relay=true, tag=🇰🇷KR-05-ss
