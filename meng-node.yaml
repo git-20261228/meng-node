@@ -1,4 +1,4 @@
-# meng 自建免费配置 2026-12-29 刷新
+# meng 自建免费配置 2026-12-29 精简版
 # 亚洲线路来源: GitHub 公开聚合 yy1588133/proxy-pool, passionsu-su/free-nodes, lemonnova/free-clash-nodes, ermaozi/get_subscribe
 # 亚洲自动组在你的设备上以 https://cp.cloudflare.com/generate_204 自动选最快; WARP 为自注册免费账号, 日本中转优先, 全挂自动退直连
 # 国内直连, 其余走节点选择
@@ -31,7 +31,14 @@ dns:
   - '*.msftconnecttest.com'
   - '*.msftncsi.com'
 proxies:
-- name: 🇯🇵JP-01-anytls
+- name: 🇯🇵JP-01-hysteria2
+  server: 129.225.181.46
+  port: 8443
+  type: hysteria2
+  password: oracle_hy2_pass_2026
+  skip-cert-verify: true
+  udp: true
+- name: 🇯🇵JP-02-anytls
   password: 7435d9dc-af4e-4e81-a3d8-97750a428fa7
   port: 56777
   server: 177.0.139.170
@@ -40,7 +47,7 @@ proxies:
   type: anytls
   udp: true
 - client-fingerprint: chrome
-  name: 🇯🇵JP-02-anytls
+  name: 🇯🇵JP-03-anytls
   password: bd596c57-76fe-4da7-8832-4fa46c67d02d
   port: 24160
   server: jp-1.fzvip1.com
@@ -48,7 +55,7 @@ proxies:
   sni: www.mihoyo.com
   type: anytls
   udp: true
-- name: 🇯🇵JP-03-trojan
+- name: 🇯🇵JP-04-trojan
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
@@ -56,20 +63,18 @@ proxies:
   sni: hk.catxstar.com
   type: trojan
   udp: true
-- name: 🇯🇵JP-04-vless
-  network: ws
-  port: 443
-  server: x.jimobenpao.com
-  servername: x.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    path: /
+- name: 🇯🇵JP-05-trojan
+  client-fingerprint: chrome
+  network: tcp
+  password: F3NzMNuYnG7akU2mSlBY
+  port: 8443
+  server: 193.123.160.109
+  skip-cert-verify: true
+  type: trojan
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP-05-vless
+  name: 🇯🇵JP-06-vless
   network: tcp
   port: 22
   reality-opts:
@@ -83,7 +88,7 @@ proxies:
   udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🇯🇵JP-06-vless
+  name: 🇯🇵JP-07-vless
   port: 443
   reality-opts:
     public-key: BrviUqqkyWBgfB9QAouW-Te4F6MG23B5LkFTEIr7znU
@@ -96,7 +101,7 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 🇯🇵JP-07-vless
+  name: 🇯🇵JP-08-vless
   network: tcp
   port: 8443
   reality-opts:
@@ -108,125 +113,20 @@ proxies:
   type: vless
   uuid: 01031a63-071e-4f08-be37-1cfd2ff60f4c
   udp: true
-- name: 🇯🇵JP-08-vless
+- name: 🇯🇵JP-09-vless
+  server: 158.101.151.157
+  port: 443
   type: vless
-  server: 132.145.119.56
-  port: 21467
-  uuid: 551bfb4b-7658-4126-a79b-4da0e11e9c92
-  network: ws
-  ws-opts: null
+  uuid: 66171cbe-0b4b-4b24-99f6-d5a822f4dc9a
   udp: true
-- name: 🇯🇵JP-09-vmess
-  server: 168.110.63.247
-  port: 8081
-  type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-10-ss
-  password: '123456'
-  port: 5555
-  server: 8.216.9.154
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-11-ss
-  password: '123456'
-  port: 5555
-  server: 8.209.253.213
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-12-ss
-  password: '123456'
-  port: 5555
-  server: 8.209.236.2
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-13-ss
-  password: '123456'
-  port: 5555
-  server: 8.216.15.30
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-14-ss
-  password: '123456'
-  port: 5555
-  server: 8.216.6.223
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-15-ss
-  password: '123456'
-  port: 5555
-  server: 8.216.9.42
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-16-ss
-  password: '123456'
-  port: 5555
-  server: 8.211.130.59
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-17-ss
-  password: '123456'
-  port: 5555
-  server: 8.216.17.52
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-18-ss
-  password: '123456'
-  port: 5555
-  server: 8.216.6.19
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-19-ss
-  password: '123456'
-  port: 5555
-  server: 47.74.17.125
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-20-ss
-  password: '123456'
-  port: 5555
-  server: 8.216.9.217
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-21-ss
-  password: '123456'
-  port: 5555
-  server: 47.74.18.249
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-22-ss
-  password: '123456'
-  port: 5555
-  server: 8.209.249.190
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇯🇵JP-23-ss
-  password: '123456'
-  port: 5555
-  server: 8.209.221.90
-  type: ss
-  udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: www.microsoft.com
+  reality-opts:
+    public-key: 99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8
+    short-id: 684c7531e599dec0
+  client-fingerprint: firefox
+  network: tcp
 - down: ''
   fingerprint: ''
   name: 🇸🇬SG-01-hysteria2
@@ -256,8 +156,15 @@ proxies:
   sni: www.bing.com
   skip-cert-verify: true
   udp: true
+- name: 🇸🇬SG-04-hysteria2
+  server: 138.2.73.238
+  port: 50160
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  skip-cert-verify: true
+  udp: true
 - client-fingerprint: chrome
-  name: 🇸🇬SG-04-anytls
+  name: 🇸🇬SG-05-anytls
   password: bd596c57-76fe-4da7-8832-4fa46c67d02d
   port: 24200
   server: hk-1.fzvip1.com
@@ -265,7 +172,7 @@ proxies:
   sni: www.lamer.com.sg
   type: anytls
   udp: true
-- name: 🇸🇬SG-05-trojan
+- name: 🇸🇬SG-06-trojan
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -278,179 +185,64 @@ proxies:
       Host: jiangjc.pages.dev
     path: /
   udp: true
-- name: 🇸🇬SG-06-vless
-  network: ws
-  port: 2053
-  server: 217.142.185.237
-  tls: false
-  type: vless
-  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
-  ws-opts:
-    headers:
-      Host: 217.142.185.237
-    path: /
+- name: 🇸🇬SG-07-trojan
+  server: 86.38.247.109
+  port: 2087
+  type: trojan
+  password: sshs8_6481354771
   udp: true
-- name: 🇸🇬SG-07-vless
+  sni: ul-singapore1.09vpn.com
+  network: tcp
+- name: 🇸🇬SG-08-vless
+  server: 91.124.168.7
+  port: 52014
   type: vless
-  server: 213.35.126.38
-  port: 443
-  uuid: 9744a73b-359d-4524-818d-0935f015692c
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 213.35.126.38
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: 🇸🇬SG-08-vless
-  network: ws
-  port: 443
-  server: 104.17.139.125
-  servername: xx.jimobenpao.com
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-  udp: true
-- client-fingerprint: chrome
-  name: 🇸🇬SG-09-vless
-  network: ws
-  port: 443
-  server: www.garmin.com
-  servername: xx.jimobenpao.com
-  tls: true
-  type: vless
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  ws-opts:
-    headers:
-      Host: xx.jimobenpao.com
-    path: /
-  udp: true
-- name: 🇸🇬SG-10-vless
-  server: 138.2.102.168
-  port: 45119
-  type: vless
-  uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
-  tls: false
-  packet-encoding: xudp
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 138.2.102.168
-  udp: true
-- name: 🇸🇬SG-11-vless
-  server: of.interviewpig.xyz
-  port: 443
-  type: vless
-  uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
   flow: xtls-rprx-vision
-  servername: of.interviewpig.xyz
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: 🇸🇬SG-12-vmess
-  server: 104.248.148.147
-  port: 21888
-  type: vmess
-  uuid: ae7486f9-d7b7-4f26-97a0-dc5b093dfa89
-  alterId: 1
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 104.248.148.147
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇸🇬SG-13-ss
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.124.168.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇸🇬SG-14-ss
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.47
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇸🇬SG-15-ss
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.142.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇸🇬SG-16-ss
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.106.74
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🇸🇬SG-17-ss
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
-  udp: true
-- name: 🇭🇰HK-01-vless
-  server: tool.toolfable.com
-  port: 443
-  type: vless
-  uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
-  tls: true
-  alpn:
-  - http/1.1
-  servername: tool.toolfable.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /70079ed6b1a3
-    headers:
-      Host: tool.toolfable.com
-  udp: true
-- name: 🇭🇰HK-02-vmess
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  tls: true
-  servername: xmfhlpy.com
-  udp: true
-- name: 🇭🇰HK-03-vmess
-  server: 47.86.198.75
-  port: 80
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  alterId: 0
-  cipher: auto
-  tls: false
-  alpn:
-  - ''
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /spn.html
-    headers:
-      Host: realname.chinatelecomhk.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+  network: tcp
+  udp: true
+- name: 🇭🇰HK-01-hysteria2
+  server: 31.57.248.176
+  port: 50160
+  type: hysteria2
+  password: b0917015b656b3dd2286b5633af0c5c1
+  skip-cert-verify: true
+  udp: true
+- name: 🇭🇰HK-02-hysteria2
+  server: 202.146.222.29
+  port: 443
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  skip-cert-verify: true
+  udp: true
+- name: 🇭🇰HK-03-trojan
+  server: 152.175.12.244
+  port: 55619
+  type: trojan
+  password: 4e9ba37c-f557-4f30-9603-7be27810b617
+  udp: true
+  sni: www.biliimg.com
+  network: tcp
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🇭🇰HK-04-vless
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ
+    short-id: 3f5079f57e81ab41
+  server: 213.110.70.181
+  servername: addons.mozilla.org
+  tls: true
+  type: vless
+  uuid: a43d2226-c682-4bd5-a23b-45af981ee9d4
   udp: true
 - down: ''
   fingerprint: ''
@@ -488,28 +280,52 @@ proxies:
   obfs: salamander
   obfs-password: FVBEvdmY9BSrqxKcnwkZQUUSOvsvZ78fFeN5xeF6-qQ
   udp: true
-- name: 🇰🇷KR-04-vmess
-  server: 54.180.96.67
-  port: 8888
-  type: vmess
-  uuid: ae7486f9-d7b7-4f26-97a0-dc5b093dfa89
-  alterId: 1
-  cipher: auto
-  tls: false
+- name: 🇰🇷KR-04-hysteria2
+  server: 132.226.226.189
+  port: 50160
+  type: hysteria2
+  password: 1671a252e2a97dc2bda4e515475931da
+  skip-cert-verify: true
+  udp: true
+- name: 🇰🇷KR-05-anytls
+  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+  port: 56778
+  server: 177.0.139.170
+  skip-cert-verify: true
+  sni: www.lamer.com.jp
+  type: anytls
+  udp: true
+- client-fingerprint: random
+  name: 🇰🇷KR-06-anytls
+  password: 47f74d8a-31f4-40fa-bea1-7a4643fd77ca
+  port: 36779
+  server: 177.2.20.241
+  skip-cert-verify: true
+  sni: www.lamer.com
+  type: anytls
+  udp: true
+- name: 🇰🇷KR-07-trojan
+  server: 43.200.1.210
+  port: 443
+  type: trojan
+  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
+  sni: 43.200.1.210
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 54.180.96.67
   udp: true
-- name: 🇰🇷KR-05-ss
-  server: 54.180.230.15
-  port: 8443
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- name: 🇰🇷KR-08-vless
+  server: 141.164.37.134
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
+  tls: true
+  flow: xtls-rprx-vision
+  servername: cloudflare.com
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  client-fingerprint: random
+  network: tcp
 - name: WARP-日本中转
   type: wireguard
   server: 162.159.192.1
@@ -568,54 +384,35 @@ proxy-groups:
   tolerance: 50
   lazy: true
   proxies:
-  - 🇯🇵JP-01-anytls
+  - 🇯🇵JP-01-hysteria2
   - 🇯🇵JP-02-anytls
-  - 🇯🇵JP-03-trojan
-  - 🇯🇵JP-04-vless
-  - 🇯🇵JP-05-vless
+  - 🇯🇵JP-03-anytls
+  - 🇯🇵JP-04-trojan
+  - 🇯🇵JP-05-trojan
   - 🇯🇵JP-06-vless
   - 🇯🇵JP-07-vless
   - 🇯🇵JP-08-vless
-  - 🇯🇵JP-09-vmess
-  - 🇯🇵JP-10-ss
-  - 🇯🇵JP-11-ss
-  - 🇯🇵JP-12-ss
-  - 🇯🇵JP-13-ss
-  - 🇯🇵JP-14-ss
-  - 🇯🇵JP-15-ss
-  - 🇯🇵JP-16-ss
-  - 🇯🇵JP-17-ss
-  - 🇯🇵JP-18-ss
-  - 🇯🇵JP-19-ss
-  - 🇯🇵JP-20-ss
-  - 🇯🇵JP-21-ss
-  - 🇯🇵JP-22-ss
-  - 🇯🇵JP-23-ss
+  - 🇯🇵JP-09-vless
   - 🇸🇬SG-01-hysteria2
   - 🇸🇬SG-02-hysteria2
   - 🇸🇬SG-03-hysteria2
-  - 🇸🇬SG-04-anytls
-  - 🇸🇬SG-05-trojan
-  - 🇸🇬SG-06-vless
-  - 🇸🇬SG-07-vless
+  - 🇸🇬SG-04-hysteria2
+  - 🇸🇬SG-05-anytls
+  - 🇸🇬SG-06-trojan
+  - 🇸🇬SG-07-trojan
   - 🇸🇬SG-08-vless
-  - 🇸🇬SG-09-vless
-  - 🇸🇬SG-10-vless
-  - 🇸🇬SG-11-vless
-  - 🇸🇬SG-12-vmess
-  - 🇸🇬SG-13-ss
-  - 🇸🇬SG-14-ss
-  - 🇸🇬SG-15-ss
-  - 🇸🇬SG-16-ss
-  - 🇸🇬SG-17-ss
-  - 🇭🇰HK-01-vless
-  - 🇭🇰HK-02-vmess
-  - 🇭🇰HK-03-vmess
+  - 🇭🇰HK-01-hysteria2
+  - 🇭🇰HK-02-hysteria2
+  - 🇭🇰HK-03-trojan
+  - 🇭🇰HK-04-vless
   - 🇰🇷KR-01-hysteria2
   - 🇰🇷KR-02-hysteria2
   - 🇰🇷KR-03-hysteria2
-  - 🇰🇷KR-04-vmess
-  - 🇰🇷KR-05-ss
+  - 🇰🇷KR-04-hysteria2
+  - 🇰🇷KR-05-anytls
+  - 🇰🇷KR-06-anytls
+  - 🇰🇷KR-07-trojan
+  - 🇰🇷KR-08-vless
 - name: WARP
   type: fallback
   url: https://cp.cloudflare.com/generate_204
@@ -634,29 +431,15 @@ proxy-groups:
   lazy: true
   hidden: true
   proxies:
-  - 🇯🇵JP-01-anytls
+  - 🇯🇵JP-01-hysteria2
   - 🇯🇵JP-02-anytls
-  - 🇯🇵JP-03-trojan
-  - 🇯🇵JP-04-vless
-  - 🇯🇵JP-05-vless
+  - 🇯🇵JP-03-anytls
+  - 🇯🇵JP-04-trojan
+  - 🇯🇵JP-05-trojan
   - 🇯🇵JP-06-vless
   - 🇯🇵JP-07-vless
   - 🇯🇵JP-08-vless
-  - 🇯🇵JP-09-vmess
-  - 🇯🇵JP-10-ss
-  - 🇯🇵JP-11-ss
-  - 🇯🇵JP-12-ss
-  - 🇯🇵JP-13-ss
-  - 🇯🇵JP-14-ss
-  - 🇯🇵JP-15-ss
-  - 🇯🇵JP-16-ss
-  - 🇯🇵JP-17-ss
-  - 🇯🇵JP-18-ss
-  - 🇯🇵JP-19-ss
-  - 🇯🇵JP-20-ss
-  - 🇯🇵JP-21-ss
-  - 🇯🇵JP-22-ss
-  - 🇯🇵JP-23-ss
+  - 🇯🇵JP-09-vless
 rules:
 - GEOSITE,cn,DIRECT
 - GEOIP,CN,DIRECT,no-resolve
